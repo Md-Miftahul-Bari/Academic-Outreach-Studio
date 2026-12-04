@@ -1,0 +1,60 @@
+{
+  "smtp_presets": {
+    "qq": {
+      "label": "QQ Mail (smtp.qq.com:465 SSL)",
+      "host": "smtp.qq.com",
+      "port": 465,
+      "security": "ssl"
+    },
+    "gmail": {
+      "label": "Gmail (smtp.gmail.com:465 SSL)",
+      "host": "smtp.gmail.com",
+      "port": 465,
+      "security": "ssl"
+    },
+    "163": {
+      "label": "163 Mail (smtp.163.com:465 SSL)",
+      "host": "smtp.163.com",
+      "port": 465,
+      "security": "ssl"
+    },
+    "outlook": {
+      "label": "Outlook / Office 365 (smtp.office365.com:587 STARTTLS)",
+      "host": "smtp.office365.com",
+      "port": 587,
+      "security": "starttls"
+    },
+    "custom": {
+      "label": "Custom SMTP Server",
+      "host": "",
+      "port": 465,
+      "security": "ssl"
+    }
+  },
+  "language_presets": {
+    "English": {
+      "label": "English",
+      "opening": "I hope this email finds you well.",
+      "subject": "Prospective {degree} Supervision Inquiry ({target_year}) – {research_short}",
+      "template": "Dear Prof. {teacher_name},\n\n{opening_line}\n\nMy name is {sender_name}, and I am currently {sender_status}. I read your faculty profile with great interest, particularly your work on {research_interest}. {bio_connection}\n\n{cv_connection}\n\nI recognize that I still have much to learn in {learning_gap}, and I am eager to study relevant literature and strengthen my foundation prior to enrollment. I sincerely hope for the opportunity to pursue my {degree} studies under your supervision.\n\nCould you kindly let me know if you are accepting {degree} students for {target_year}? If convenient, I would greatly appreciate a brief 10–15 minute online or in-person chat to ask for your advice on preparation and readings.\n\nI have attached my CV for your reference. Thank you very much for your time and consideration.\n\nBest regards,\n\n{sender_signature}"
+    },
+    "Chinese": {
+      "label": "Chinese (中文)",
+      "opening": "您好！希望您近来一切安好。",
+      "subject": "咨询{target_year}年{degree_zh}指导机会——{sender_name}",
+      "template": "尊敬的{teacher_name}老师：\n\n{opening_line}\n\n我是{sender_name}，目前{sender_status_zh}。我认真阅读了您的主页简介，对您在{research_interest}等方向的研究非常感兴趣。{bio_connection}\n\n{cv_connection}\n\n我深知自己目前在{learning_gap}方面还有很多需要深入学习的地方，但我对您的科研方向抱有浓厚兴趣，也非常愿意在入学前提前系统学习相关理论与文献。我诚恳地希望能有机会在您的指导下学习和成长，申请攻读您的{degree_zh}。\n\n请问您{target_year}年是否招收{degree_zh}？如您方便，非常希望能有机会与您进行10–15分钟的线上或线下交流，向您请教需要提前准备的知识与参考文献。若您今年名额已满，也恳请您给予宝贵建议，我将不胜感激。\n\n随信附上我的个人简历，供您参考；若您能在百忙之中抽空查看，我将感激不尽。感谢您的宝贵时间！\n\n此致\n敬礼！\n\n{sender_signature}"
+    },
+    "Bilingual": {
+      "label": "Bilingual (English + 中文)",
+      "opening": "I hope this email finds you well. 您好！希望您近来一切安好。",
+      "subject": "Prospective {degree} Inquiry ({target_year}) / 咨询{target_year}年{degree_zh}指导机会 – {sender_name}",
+      "template": "Dear Prof. {teacher_name} / 尊敬的{teacher_name}老师：\n\n{opening_line}\n\nMy name is {sender_name} ({sender_status}). I read your faculty profile with great interest, especially your research on {research_interest}. {bio_connection}\n\n{cv_connection}\n\nI am eager to strengthen my background in {learning_gap} before enrollment and would be honored to pursue my {degree} under your supervision. Could you let me know whether you have {target_year} openings for {degree} students? I have attached my CV for your reference.\n\n（中文简介：我目前{sender_status_zh}，对您在{research_interest}方向的工作十分感兴趣，期待有机会向您请教并申请{target_year}年{degree_zh}。随信附上简历，感谢您的宝贵时间！）\n\nBest regards / 此致敬礼,\n\n{sender_signature}"
+    },
+    "Custom": {
+      "label": "Other / Custom Language (AI or Manual Template)",
+      "opening": "I hope this email finds you well.",
+      "subject": "Prospective {degree} Inquiry ({target_year}) – {sender_name}",
+      "template": "Dear Prof. {teacher_name},\n\n{opening_line}\n\nI am {sender_name} ({sender_status}). I am very interested in your research on {research_interest}. {bio_connection}\n\n{cv_connection}\n\nI would love to learn more about {learning_gap} and inquire whether you are accepting {degree} students for {target_year}. My CV is attached.\n\nBest regards,\n\n{sender_signature}"
+    }
+  }
+}

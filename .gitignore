@@ -1,0 +1,24 @@
+# Personal data, CVs, scraped outputs, credentials, and logs (NEVER commit!)
+data/
+uploads/
+*.pdf
+*.docx
+*.doc
+sent_log.csv
+email_drafts.csv
+scraped_teachers.csv
+.env
+*.env
+secrets.json
+
+# Python / IDE artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
