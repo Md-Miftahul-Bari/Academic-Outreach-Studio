@@ -26,23 +26,9 @@ A universal, open-source academic outreach tool that takes **any university facu
    ```
    *(The app still launches with pure Python 3.8+ standard library if you skip this step.)*
 3. **Run `app.py`** (click the `▶` button in VS Code, or run `python app.py`).
-   - Your browser will open `http://127.0.0.1:8765`.
+   - Your browser will open the local dashboard automatically (usually `http://127.0.0.1:8765`, or the next available port if `8765` is busy).
+   - You can also specify a port with `python app.py --port 9000` (or `--port 0` for any free port).
    - For terminal-only mode: `python app.py --cli`.
-
----
-
-## Pushing to GitHub Safely
-
-`.gitignore` already protects your personal CVs (`*.pdf`, `*.docx`), `data/`, `sent_log.csv`, `email_drafts.csv`, and `.env` files.
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Academic Outreach Studio"
-git branch -M main
-git remote add origin https://github.com/<your-username>/academic-outreach-studio.git
-git push -u origin main
-```
 
 ---
 
